@@ -1,0 +1,101 @@
+Age_Group,Occupation,Purchase_Frequency,Product_Category,Spending_Range,Shopping_Time,Payment_Method,Buying_Factor,Purchase_Reason,Same_Product_Frequency,Unavailable_Product_Action,Categories_Per_Visit
+18–24 years old,Student,2–3 times a week,Rice and basic food products,₱1–₱50,10:01 AM–2:00 PM,Cash,Affordable price,Daily personal needs,Often,Visit another store,2 category
+25–34 years old,Self employed,Once a week,Snacks and beverages,₱1–₱50,2:01 PM–6:00 PM,Cash,Product availability,Daily personal needs,Sometimes,Choose a similar product,3 category
+55 years old and above,Household member,2–3 times a week,Rice and basic food products,₱51–₱100,6:00 AM–10:00 AM,Cash,Affordable price,Household consumption,Always,Buy another brand,2 category
+35–44 years old,Private employee,2-3 times a month,Personal care products,₱101–₱200,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Sometimes,Visit another store,5 or more categories
+18–24 years old,Student,Daily,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Gcash,Product quality,Daily personal needs,Rarely,Visit another store,1 category
+18–24 years old,Student,Once a week,School and office supplies,₱1–₱50,6:01 PM–10:00 PM,Cash,Product availability,School or work requirements,Rarely,Buy another brand,2 category
+25–34 years old,Unemployed,2-3 times a month,Rice and basic food products,₱101–₱200,10:01 AM–2:00 PM,Cash,Affordable price,Family needs,Often,Visit another store,5 or more categories
+45–54 years old,Household member,2-3 times a month,Rice and basic food products,₱201–₱300,2:01 PM–6:00 PM,Cash,Product quality,Household consumption,Often,Choose a similar product,5 or more categories
+18–24 years old,Student,Daily,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Cash,Product availability,Daily personal needs,Always,Choose a similar product,1 category
+25–34 years old,Government employee,Once a month,Household cleaning supplies,₱201–₱300,2:01 PM–6:00 PM,Gcash,Product quality,Household consumption,Often,Visit another store,5 or more categories
+55 years old and above,Household member,2-3 times a month,Rice and basic food products,₱51–₱100,6:00 AM–10:00 AM,Cash,Product availability,Family needs,Always,Choose a similar product,4 category
+35–44 years old,Self employed,2–3 times a week,Canned goods and instant food,₱1–₱50,6:00 AM–10:00 AM,Cash,Affordable price,Daily personal needs,Always,Choose a similar product,4 category
+55 years old and above,Unemployed,Once a month,Rice and basic food products,₱51–₱100,6:00 AM–10:00 AM,Cash,Product quality,Household consumption,Always,Visit another store,3 category
+18–24 years old,Student,Daily,Snacks and beverages,₱1–₱50,2:01 PM–6:00 PM,Cash,Product availability,Daily personal needs,Often,Visit another store,5 or more categories
+25–34 years old,Government employee,2–3 times a week,Personal care products,₱201–₱300,6:01 PM–10:00 PM,Gcash,Product quality,Daily personal needs,Sometimes,Visit another store,5 or more categories
+45–54 years old,Self employed,2–3 times a week,Rice and basic food products,₱1–₱50,10:01 AM–2:00 PM,Cash,Product availability,Daily personal needs,Often,Buy another brand,2 category
+18–24 years old,Student,Once a month,School and office supplies,₱1–₱50,6:01 PM–10:00 PM,Cash,Product availability,School or work requirements,Rarely,Choose a similar product,2 category
+25–34 years old,Government employee,Once a week,Snacks and beverages,₱1–₱50,6:01 PM–10:00 PM,Cash,Affordable price,Daily personal needs,Rarely,Choose a similar product,3 category
+55 years old and above,Household member,2–3 times a week,Household cleaning supplies,₱51–₱100,10:01 AM–2:00 PM,Cash,Product quality,Household consumption,Often,Visit another store,1 category
+35–44 years old,Self employed,Once a week,Personal care products,₱51–₱100,6:01 PM–10:00 PM,Cash,Product quality,Daily personal needs,Always,Wait until it becomes available,5 or more categories
+18–24 years old,Student,Daily,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Gcash,Affordable price,Daily personal needs,Often,Buy another brand,2 category
+25–34 years old,Household member,2-3 times a month,Rice and basic food products,₱51–₱100,10:01 AM–2:00 PM,Cash,Product availability,Family needs,Sometimes,Buy another brand,5 or more categories
+45–54 years old,Government employee,2-3 times a month,School and office supplies,₱201–₱300,10:01 AM–2:00 PM,Cash,Product quality,School or work requirements,Sometimes,Visit another store,3 category
+55 years old and above,Government employee,2–3 times a week,Rice and basic food products,₱301 and above,2:01 PM–6:00 PM,Cash,Affordable price,Emergency or unexpected needs,Always,Choose a similar product,5 or more categories
+55 years old and above,Unemployed,Once a week,Rice and basic food products,₱51–₱100,6:00 AM–10:00 AM,Cash,Product quality,Family needs,Often,Visit another store,1 category
+25–34 years old,Private employee,2–3 times a week,Personal care products,₱301 and above,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Always,Wait until it becomes available,5 or more categories
+35–44 years old,Self employed,Once a week,Household cleaning supplies,₱201–₱300,2:01 PM–6:00 PM,Cash,Product quality,Household consumption,Often,Visit another store,4 category
+18–24 years old,Student,Daily,Snacks and beverages,₱1–₱50,6:01 PM–10:00 PM,Gcash,Product availability,Daily personal needs,Sometimes,Choose a similar product,1 category
+18–24 years old,Student,Once a month,Snacks and beverages,₱51–₱100,6:01 PM–10:00 PM,Gcash,Affordable price,Daily personal needs,Sometimes,Choose a similar product,3 category
+18–24 years old,Unemployed,Once a week,Snacks and beverages,₱51–₱100,10:01 AM–2:00 PM,Cash,Affordable price,Daily personal needs,Often,Visit another store,1 category
+55 years old and above,Household member,2–3 times a week,Household cleaning supplies,₱301 and above,6:00 AM–10:00 AM,Cash,Product quality,Household consumption,Sometimes,Buy another brand,5 or more categories
+25–34 years old,Private employee,Daily,Rice and basic food products,₱301 and above,6:01 PM–10:00 PM,Cash,Product quality,Family needs,Always,Buy another brand,5 or more categories
+45–54 years old,Government employee,2-3 times a month,Rice and basic food products,₱301 and above,6:01 PM–10:00 PM,Cash,Product quality,Emergency or unexpected needs,Always,Visit another store,5 or more categories
+55 years old and above,Household member,2-3 times a month,Rice and basic food products,₱301 and above,2:01 PM–6:00 PM,Cash,Affordable price,Household consumption,Always,Visit another store,5 or more categories
+55 years old and above,Unemployed,Once a week,Canned goods and instant food,₱301 and above,10:01 AM–2:00 PM,Cash,Brand,Family needs,Always,Choose a similar product,5 or more categories
+45–54 years old,Self employed,Once a week,Rice and basic food products,₱301 and above,2:01 PM–6:00 PM,Cash,Product quality,Family needs,Always,Visit another store,4 category
+55 years old and above,Household member,2-3 times a month,Rice and basic food products,₱301 and above,10:01 AM–2:00 PM,Cash,Brand,Emergency or unexpected needs,Often,Choose a similar product,5 or more categories
+35–44 years old,Private employee,Once a week,School and office supplies,₱301 and above,6:01 PM–10:00 PM,Cash,Brand,School or work requirements,Sometimes,Visit another store,5 or more categories
+18–24 years old,Student,Daily,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Gcash,Affordable price,Daily personal needs,Often,Choose a similar product,1 category
+35–44 years old,Private employee,2-3 times a month,Personal care products,₱101–₱200,6:00 AM–10:00 AM,Cash,Brand,Daily personal needs,Often,Wait until it becomes available,5 or more categories
+55 years old and above,Unemployed,Once a week,Rice and basic food products,₱301 and above,6:00 AM–10:00 AM,Cash,Brand,Family needs,Often,Visit another store,5 or more categories
+25–34 years old,Private employee,Once a week,Rice and basic food products,₱301 and above,6:00 AM–10:00 AM,Cash,Product availability,Family needs,Always,Visit another store,5 or more categories
+18–24 years old,Student,Daily,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Cash,Product quality,Daily personal needs,Often,Choose a similar product,2 category
+35–44 years old,Private employee,Once a week,Snacks and beverages,₱101–₱200,2:01 PM–6:00 PM,Cash,Product quality,Household consumption,Sometimes,Cancel the purchase,2 category
+18–24 years old,Government employee,Once a week,Canned goods and instant food,₱51–₱100,2:01 PM–6:00 PM,Maya,Affordable price,School or work requirements,Sometimes,Buy another brand,1 category
+25–34 years old,Government employee,Once a week,Snacks and beverages,₱51–₱100,10:01 AM–2:00 PM,Cash,Product quality,Household consumption,Often,Wait until it becomes available,2 category
+45–54 years old,Government employee,Once a week,Personal care products,₱201–₱300,2:01 PM–6:00 PM,Gcash,Brand,Household consumption,Often,Visit another store,2 category
+25–34 years old,Private employee,Once a week,Personal care products,₱51–₱100,2:01 PM–6:00 PM,Cash,Product quality,Family needs,Sometimes,Wait until it becomes available,2 category
+18–24 years old,Student,2–3 times a week,Snacks and beverages,₱101–₱200,2:01 PM–6:00 PM,Gcash,Brand,Family needs,Sometimes,Wait until it becomes available,3 category
+45–54 years old,Private employee,2–3 times a week,Canned goods and instant food,₱201–₱300,10:01 AM–2:00 PM,Cash,Brand,Household consumption,Sometimes,Choose a similar product,3 category
+18–24 years old,Government employee,Once a week,Canned goods and instant food,₱101–₱200,2:01 PM–6:00 PM,Gcash,Brand,Household consumption,Sometimes,Choose a similar product,4 category
+25–34 years old,Self employed,2-3 times a month,Snacks and beverages,₱101–₱200,10:01 AM–2:00 PM,Maya,Brand,Household consumption,Sometimes,Visit another store,3 category
+25–34 years old,Student,2–3 times a week,Snacks and beverages,₱101–₱200,2:01 PM–6:00 PM,Maya,Brand,Household consumption,Often,Choose a similar product,1 category
+25–34 years old,Private employee,Once a week,Canned goods and instant food,₱201–₱300,6:00 AM–10:00 AM,Cash,Product quality,Family needs,Often,Wait until it becomes available,2 category
+35–44 years old,Private employee,Once a week,Canned goods and instant food,₱101–₱200,2:01 PM–6:00 PM,Debit card,Brand,Family needs,Sometimes,Visit another store,3 category
+35–44 years old,Government employee,Once a week,Personal care products,₱101–₱200,10:01 AM–2:00 PM,Debit card,Product quality,Household consumption,Sometimes,Wait until it becomes available,3 category
+18–24 years old,Self employed,Once a week,Canned goods and instant food,₱51–₱100,10:01 AM–2:00 PM,Cash,Brand,Household consumption,Always,Visit another store,3 category
+45–54 years old,Self employed,Once a week,Snacks and beverages,₱201–₱300,2:01 PM–6:00 PM,Gcash,Product size or quantity,Household consumption,Never,Visit another store,2 category
+45–54 years old,Unemployed,2-3 times a month,Snacks and beverages,₱201–₱300,2:01 PM–6:00 PM,Cash,Brand,School or work requirements,Often,Buy another brand,4 category
+25–34 years old,Household member,Once a month,Snacks and beverages,₱201–₱300,6:01 PM–10:00 PM,Cash,Brand,Household consumption,Always,Buy another brand,1 category
+25–34 years old,Self employed,Once a week,Snacks and beverages,₱101–₱200,10:01 AM–2:00 PM,Cash,Affordable price,Daily personal needs,Often,Cancel the purchase,3 category
+18–24 years old,Student,Daily,Personal care products,₱301 and above,10:01 AM–2:00 PM,Cash,Affordable price,Daily personal needs,Always,Visit another store,5 or more categories
+18–24 years old,Government employee,2–3 times a week,Personal care products,₱301 and above,2:01 PM–6:00 PM,Cash,Brand,Daily personal needs,Often,Choose a similar product,3 category
+25–34 years old,Government employee,2–3 times a week,Canned goods and instant food,₱51–₱100,6:00 AM–10:00 AM,Cash,Brand,Household consumption,Always,Choose a similar product,2 category
+25–34 years old,Unemployed,Once a week,Rice and basic food products,₱51–₱100,2:01 PM–6:00 PM,Cash,Affordable price,Daily personal needs,Always,Visit another store,2 category
+25–34 years old,Self employed,Daily,Personal care products,₱201–₱300,10:01 AM–2:00 PM,Cash,Product quality,Household consumption,Sometimes,Choose a similar product,1 category
+25–34 years old,Self employed,2–3 times a week,Household cleaning supplies,₱101–₱200,6:00 AM–10:00 AM,Cash,Product quality,Household consumption,Often,Wait until it becomes available,5 or more categories
+18–24 years old,Student,Once a week,Snacks and beverages,₱1–₱50,6:01 PM–10:00 PM,Gcash,Affordable price,Daily personal needs,Often,Buy another brand,4 category
+25–34 years old,Private employee,2-3 times a month,Rice and basic food products,₱51–₱100,2:01 PM–6:00 PM,Cash,Product quality,Family needs,Always,Choose a similar product,3 category
+18–24 years old,Student,Once a month,School and office supplies,₱1–₱50,6:01 PM–10:00 PM,Cash,Affordable price,School or work requirements,Always,Visit another store,1 category
+18–24 years old,Student,Daily,Rice and basic food products,₱1–₱50,6:01 PM–10:00 PM,Gcash,Affordable price,Daily personal needs,Always,Visit another store,5 or more categories
+45–54 years old,Private employee,Once a week,Personal care products,₱51–₱100,2:01 PM–6:00 PM,Cash,Affordable price,Daily personal needs,Often,Visit another store,5 or more categories
+55 years old and above,Household member,Once a month,Household cleaning supplies,₱301 and above,2:01 PM–6:00 PM,Cash,Brand,Household consumption,Always,Choose a similar product,5 or more categories
+55 years old and above,Unemployed,Once a month,Canned goods and instant food,₱1–₱50,6:00 AM–10:00 AM,Cash,Affordable price,Family needs,Always,Buy another brand,4 category
+35–44 years old,Private employee,Once a week,Rice and basic food products,₱301 and above,2:01 PM–6:00 PM,Cash,Product size or quantity,Family needs,Always,Visit another store,5 or more categories
+18–24 years old,Household member,2–3 times a week,Household cleaning supplies,₱51–₱100,10:01 AM–2:00 PM,Cash,Brand,Household consumption,Sometimes,Visit another store,4 category
+35–44 years old,Government employee,Once a week,Canned goods and instant food,₱51–₱100,6:00 AM–10:00 AM,Cash,Product quality,Daily personal needs,Always,Buy another brand,4 category
+18–24 years old,Student,2–3 times a week,Personal care products,₱101–₱200,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Sometimes,Visit another store,3 category
+35–44 years old,Government employee,Once a week,Canned goods and instant food,₱51–₱100,2:01 PM–6:00 PM,Cash,Affordable price,Family needs,Often,Choose a similar product,3 category
+55 years old and above,Household member,2-3 times a month,Rice and basic food products,₱301 and above,2:01 PM–6:00 PM,Cash,Product quality,Family needs,Always,Buy another brand,5 or more categories
+18–24 years old,Student,2–3 times a week,Snacks and beverages,₱51–₱100,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Sometimes,Choose a similar product,3 category
+45–54 years old,Self employed,Once a week,Rice and basic food products,₱301 and above,6:01 PM–10:00 PM,Cash,Brand,Family needs,Always,Visit another store,5 or more categories
+35–44 years old,Government employee,Once a week,Snacks and beverages,₱51–₱100,2:01 PM–6:00 PM,Cash,Affordable price,Daily personal needs,Sometimes,Choose a similar product,2 category
+25–34 years old,Government employee,2–3 times a week,Canned goods and instant food,₱51–₱100,2:01 PM–6:00 PM,Cash,Product quality,Family needs,Always,Buy another brand,3 category
+45–54 years old,Private employee,Once a month,Personal care products,₱201–₱300,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Sometimes,Visit another store,4 category
+25–34 years old,Self employed,Once a week,Personal care products,₱101–₱200,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Sometimes,Visit another store,3 category
+55 years old and above,Unemployed,2–3 times a week,Household cleaning supplies,₱101–₱200,10:01 AM–2:00 PM,Cash,Brand,Household consumption,Always,Buy another brand,5 or more categories
+18–24 years old,Student,Once a week,Canned goods and instant food,₱1–₱50,2:01 PM–6:00 PM,Cash,Brand,Daily personal needs,Always,Buy another brand,2 category
+18–24 years old,Student,2–3 times a week,Snacks and beverages,₱201–₱300,6:01 PM–10:00 PM,Cash,Brand,Daily personal needs,Rarely,Visit another store,4 category
+45–54 years old,Self employed,2–3 times a week,School and office supplies,₱201–₱300,6:01 PM–10:00 PM,Cash,Product availability,School or work requirements,Sometimes,Choose a similar product,3 category
+45–54 years old,Private employee,2–3 times a week,Snacks and beverages,₱101–₱200,10:01 AM–2:00 PM,Cash,Product quality,Daily personal needs,Sometimes,Visit another store,5 or more categories
+25–34 years old,Private employee,2–3 times a week,Canned goods and instant food,₱301 and above,6:01 PM–10:00 PM,Cash,Brand,Emergency or unexpected needs,Always,Choose a similar product,5 or more categories
+18–24 years old,Student,Once a week,Canned goods and instant food,₱1–₱50,6:01 PM–10:00 PM,Cash,Affordable price,Daily personal needs,Often,Buy another brand,2 category
+45–54 years old,Self employed,Once a week,Household cleaning supplies,₱101–₱200,2:01 PM–6:00 PM,Cash,Brand,Household consumption,Always,Choose a similar product,5 or more categories
+35–44 years old,Household member,Once a week,Rice and basic food products,₱201–₱300,10:01 AM–2:00 PM,Cash,Brand,Family needs,Often,Visit another store,4 category
+35–44 years old,Unemployed,Once a week,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Cash,Product quality,Daily personal needs,Often,Buy another brand,2 category
+18–24 years old,Student,Daily,Rice and basic food products,₱51–₱100,10:01 AM–2:00 PM,Cash,Brand,Daily personal needs,Often,Choose a similar product,4 category
+35–44 years old,Private employee,2-3 times a month,Rice and basic food products,₱101–₱200,6:00 AM–10:00 AM,Cash,Product quality,Emergency or unexpected needs,Sometimes,Buy another brand,4 category
+55 years old and above,Household member,2-3 times a month,Household cleaning supplies,₱51–₱100,6:00 AM–10:00 AM,Cash,Brand,Household consumption,Always,Visit another store,5 or more categories
+18–24 years old,Student,Once a week,Canned goods and instant food,₱1–₱50,10:01 AM–2:00 PM,Cash,Affordable price,Daily personal needs,Sometimes,Buy another brand,2 category
