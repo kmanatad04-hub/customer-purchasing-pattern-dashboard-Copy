@@ -797,5 +797,8 @@ else:
                 ):
 
                     with snapshot_cols[index % 3]:
+                            st.markdown(f"**{row[0]}**")
+                            st.write(row[1])
+                            st.caption(f"{row[2]} | {row[3]}")
 
                 
